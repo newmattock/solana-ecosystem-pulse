@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-05T22:50:01Z`  
+Generated: `2026-12-06T03:54:19Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,43 +11,43 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `477951533` / `455961235` |
-| Epoch / progress | `1106` / `36.93%` |
-| Recent throughput | `1.9K` TPS |
-| Recent slot time | `216.61` ms |
-| Active validators | `635` |
-| Delinquent validators | `39` (5.79%) |
-| SOL price | `$56.55` (2.90% 24h) |
-| Solana TVL | `$3,913,773,587.00` |
-| DEX volume | `$2,356,731,885.91` (24h) |
-| Stablecoin supply | `$12,426,054,214.36` |
+| Slot / block height | `478037135` / `456046464` |
+| Epoch / progress | `1106` / `56.74%` |
+| Recent throughput | `1.5K` TPS |
+| Recent slot time | `212.77` ms |
+| Active validators | `637` |
+| Delinquent validators | `37` (5.49%) |
+| SOL price | `$59.14` (4.75% 24h) |
+| Solana TVL | `$3,958,044,174.00` |
+| DEX volume | `$2,261,411,097.56` (24h) |
+| Stablecoin supply | `$12,334,766,682.13` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 1.9K | 216.61 ms | 116K |
-| 60.0 s | 2.1K | 213.52 ms | 126K |
-| 60.0 s | 2.3K | 210.53 ms | 140K |
-| 60.0 s | 1.9K | 212.77 ms | 114K |
-| 60.0 s | 1.6K | 216.61 ms | 98K |
+| 60.0 s | 1.5K | 212.77 ms | 93K |
+| 60.0 s | 1.5K | 212.77 ms | 91K |
+| 60.0 s | 1.9K | 211.27 ms | 115K |
+| 60.0 s | 1.4K | 212.77 ms | 86K |
+| 60.0 s | 1.4K | 211.27 ms | 85K |
 
 ## Validator concentration
 
-Total active stake: `415501074B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `411431561B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
-| 1 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 3.93% | 0% |
-| 2 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 3.88% | 7% |
-| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 2.72% | 0% |
-| 4 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 2.44% | 0% |
-| 5 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 2.41% | 10% |
-| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 2.17% | 7% |
-| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 2.13% | 5% |
-| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 1.91% | 7% |
-| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 1.67% | 0% |
-| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 1.53% | 5% |
+| 1 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 3.97% | 0% |
+| 2 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 3.92% | 7% |
+| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 2.75% | 0% |
+| 4 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 2.47% | 0% |
+| 5 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 2.43% | 10% |
+| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 2.19% | 7% |
+| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 2.15% | 5% |
+| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 1.93% | 7% |
+| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 1.68% | 0% |
+| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 1.55% | 5% |
 
 ## Signals
 
