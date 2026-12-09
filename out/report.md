@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-09T00:41:44Z`  
+Generated: `2026-12-09T11:58:31Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,30 +11,30 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `479197742` / `457206254` |
-| Epoch / progress | `1109` / `25.40%` |
-| Recent throughput | `1.9K` TPS |
-| Recent slot time | `211.27` ms |
+| Slot / block height | `479388050` / `457396255` |
+| Epoch / progress | `1109` / `69.46%` |
+| Recent throughput | `1.5K` TPS |
+| Recent slot time | `212.77` ms |
 | Active validators | `636` |
 | Delinquent validators | `38` (5.64%) |
-| SOL price | `$59.94` (1.31% 24h) |
-| Solana TVL | `$4,156,371,415.00` |
-| DEX volume | `$1,269,115,267.87` (24h) |
-| Stablecoin supply | `$13,406,157,560.07` |
+| SOL price | `$60.73` (0.88% 24h) |
+| Solana TVL | `$4,170,659,262.00` |
+| DEX volume | `$1,036,957,945.04` (24h) |
+| Stablecoin supply | `$13,503,427,092.15` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 1.9K | 211.27 ms | 116K |
-| 60.0 s | 2.3K | 213.52 ms | 136K |
-| 60.0 s | 2.1K | 211.27 ms | 124K |
-| 60.0 s | 2.4K | 210.53 ms | 142K |
-| 60.0 s | 2.0K | 217.39 ms | 117K |
+| 60.0 s | 1.5K | 212.77 ms | 87K |
+| 60.0 s | 940.2 | 211.27 ms | 56K |
+| 60.0 s | 1.0K | 212.01 ms | 60K |
+| 60.0 s | 777.6 | 215.83 ms | 47K |
+| 60.0 s | 888.7 | 214.29 ms | 53K |
 
 ## Validator concentration
 
-Total active stake: `412608778B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `412571731B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
@@ -51,6 +51,7 @@ Total active stake: `412608778B` lamports. The table is ranked by activated stak
 
 ## Signals
 
+- **watch** `tps-shift`
 - **watch** `validator-delinquency`
 
 ## Sources and limitations
