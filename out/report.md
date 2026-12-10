@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-10T02:56:14Z`  
+Generated: `2026-12-10T18:00:04Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,30 +11,30 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `479639292` / `457647304` |
-| Epoch / progress | `1110` / `27.61%` |
-| Recent throughput | `2.2K` TPS |
-| Recent slot time | `212.77` ms |
-| Active validators | `636` |
-| Delinquent validators | `39` (5.78%) |
-| SOL price | `$61.04` (3.05% 24h) |
-| Solana TVL | `$4,343,627,914.00` |
-| DEX volume | `$1,036,986,871.04` (24h) |
-| Stablecoin supply | `$13,718,168,155.50` |
+| Slot / block height | `479892392` / `457900227` |
+| Epoch / progress | `1110` / `86.20%` |
+| Recent throughput | `1.9K` TPS |
+| Recent slot time | `214.29` ms |
+| Active validators | `637` |
+| Delinquent validators | `38` (5.63%) |
+| SOL price | `$59.17` (-4.46% 24h) |
+| Solana TVL | `$4,078,704,048.00` |
+| DEX volume | `$1,317,957,366.38` (24h) |
+| Stablecoin supply | `$13,716,165,602.02` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 2.2K | 212.77 ms | 134K |
-| 60.0 s | 1.7K | 213.52 ms | 103K |
-| 60.0 s | 1.8K | 211.27 ms | 105K |
-| 60.0 s | 2.0K | 215.05 ms | 119K |
-| 60.0 s | 1.8K | 213.52 ms | 108K |
+| 60.0 s | 1.9K | 214.29 ms | 112K |
+| 60.0 s | 1.9K | 213.52 ms | 111K |
+| 60.0 s | 2.0K | 211.27 ms | 120K |
+| 60.0 s | 2.6K | 213.52 ms | 156K |
+| 60.0 s | 2.5K | 215.05 ms | 152K |
 
 ## Validator concentration
 
-Total active stake: `413489671B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `413618898B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
@@ -51,7 +51,6 @@ Total active stake: `413489671B` lamports. The table is ranked by activated stak
 
 ## Signals
 
-- **watch** `tps-shift`
 - **watch** `validator-delinquency`
 
 ## Sources and limitations
