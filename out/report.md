@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-13T07:03:34Z`  
+Generated: `2026-12-13T22:47:57Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,30 +11,30 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `480917010` / `458924172` |
-| Epoch / progress | `1113` / `23.38%` |
-| Recent throughput | `1.8K` TPS |
-| Recent slot time | `211.27` ms |
-| Active validators | `638` |
-| Delinquent validators | `44` (6.45%) |
-| SOL price | `$57.92` (0.12% 24h) |
-| Solana TVL | `$4,027,136,134.00` |
-| DEX volume | `$888,286,320.38` (24h) |
-| Stablecoin supply | `$13,347,377,031.20` |
+| Slot / block height | `481180837` / `459187877` |
+| Epoch / progress | `1113` / `84.45%` |
+| Recent throughput | `1.9K` TPS |
+| Recent slot time | `214.29` ms |
+| Active validators | `637` |
+| Delinquent validators | `45` (6.60%) |
+| SOL price | `$57.56` (-0.19% 24h) |
+| Solana TVL | `$4,018,314,673.00` |
+| DEX volume | `$684,138,301.38` (24h) |
+| Stablecoin supply | `$13,347,518,491.77` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 1.8K | 211.27 ms | 107K |
-| 60.0 s | 1.6K | 218.98 ms | 99K |
-| 60.0 s | 1.9K | 206.90 ms | 112K |
-| 60.0 s | 1.3K | 216.61 ms | 79K |
-| 60.0 s | 1.6K | 218.18 ms | 95K |
+| 60.0 s | 1.9K | 214.29 ms | 113K |
+| 60.0 s | 1.4K | 216.61 ms | 82K |
+| 60.0 s | 1.7K | 216.61 ms | 99K |
+| 60.0 s | 1.7K | 216.61 ms | 101K |
+| 60.0 s | 1.5K | 211.27 ms | 88K |
 
 ## Validator concentration
 
-Total active stake: `414064688B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `414143811B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
@@ -45,7 +45,7 @@ Total active stake: `414064688B` lamports. The table is ranked by activated stak
 | 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 2.41% | 0% |
 | 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 2.17% | 7% |
 | 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 2.16% | 5% |
-| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 1.93% | 7% |
+| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 1.92% | 7% |
 | 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 1.67% | 0% |
 | 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 1.56% | 5% |
 
