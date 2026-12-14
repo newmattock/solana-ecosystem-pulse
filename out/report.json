@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-13T22:47:57Z",
+  "generatedAt": "2026-12-14T10:41:25Z",
   "network": {
     "name": "Solana",
     "cluster": "mainnet-beta",
@@ -10,177 +10,177 @@
     "rpc": "ok",
     "rpcChecksPassed": 7,
     "rpcChecksTotal": 7,
-    "slot": 481180837,
-    "blockHeight": 459187877,
-    "blockTime": 1797202069
+    "slot": 481379548,
+    "blockHeight": 459383239,
+    "blockTime": 1797244878
   },
   "epoch": {
-    "epoch": 1113,
-    "absoluteSlot": 481180837,
-    "slotIndex": 364837,
+    "epoch": 1114,
+    "absoluteSlot": 481379548,
+    "slotIndex": 131548,
     "slotsInEpoch": 432000,
-    "transactionCount": 571058089584,
-    "progress": 0.8445300925925926
+    "transactionCount": 571124574633,
+    "progress": 0.30450925925925926
   },
   "performance": {
     "sampleCount": 5,
     "latest": {
-      "numTransactions": 112650.0,
+      "numTransactions": 70768.0,
       "samplePeriodSecs": 60.0,
-      "numSlots": 280.0,
-      "tps": 1877.5,
-      "slotTimeMs": 214.28571428571428
+      "numSlots": 273.0,
+      "tps": 1179.4666666666667,
+      "slotTimeMs": 219.78021978021977
     },
     "samples": [
       {
-        "numTransactions": 112650.0,
+        "numTransactions": 70768.0,
+        "samplePeriodSecs": 60.0,
+        "numSlots": 273.0,
+        "tps": 1179.4666666666667,
+        "slotTimeMs": 219.78021978021977
+      },
+      {
+        "numTransactions": 79821.0,
+        "samplePeriodSecs": 60.0,
+        "numSlots": 281.0,
+        "tps": 1330.35,
+        "slotTimeMs": 213.52313167259786
+      },
+      {
+        "numTransactions": 72168.0,
+        "samplePeriodSecs": 60.0,
+        "numSlots": 281.0,
+        "tps": 1202.8,
+        "slotTimeMs": 213.52313167259786
+      },
+      {
+        "numTransactions": 80111.0,
         "samplePeriodSecs": 60.0,
         "numSlots": 280.0,
-        "tps": 1877.5,
+        "tps": 1335.1833333333334,
         "slotTimeMs": 214.28571428571428
       },
       {
-        "numTransactions": 82325.0,
+        "numTransactions": 78189.0,
         "samplePeriodSecs": 60.0,
-        "numSlots": 277.0,
-        "tps": 1372.0833333333333,
-        "slotTimeMs": 216.60649819494586
-      },
-      {
-        "numTransactions": 99132.0,
-        "samplePeriodSecs": 60.0,
-        "numSlots": 277.0,
-        "tps": 1652.2,
-        "slotTimeMs": 216.60649819494586
-      },
-      {
-        "numTransactions": 101338.0,
-        "samplePeriodSecs": 60.0,
-        "numSlots": 277.0,
-        "tps": 1688.9666666666667,
-        "slotTimeMs": 216.60649819494586
-      },
-      {
-        "numTransactions": 88199.0,
-        "samplePeriodSecs": 60.0,
-        "numSlots": 284.0,
-        "tps": 1469.9833333333333,
-        "slotTimeMs": 211.26760563380282
+        "numSlots": 274.0,
+        "tps": 1303.15,
+        "slotTimeMs": 218.97810218978103
       }
     ],
     "anomaly": {
-      "baselineTps": 1561.0916666666667,
-      "baselineSlotTimeMs": 216.60649819494586,
-      "tpsDelta": 0.20268401919596862,
-      "slotTimeDelta": -0.01071428571428579,
+      "baselineTps": 1316.75,
+      "baselineSlotTimeMs": 213.90442297915607,
+      "tpsDelta": -0.1042592240997405,
+      "slotTimeDelta": 0.027469262763380388,
       "flags": []
     }
   },
   "validators": {
-    "currentCount": 637,
-    "delinquentCount": 45,
-    "delinquentRate": 0.06598240469208211,
-    "totalStake": 414143810723817024,
+    "currentCount": 636,
+    "delinquentCount": 46,
+    "delinquentRate": 0.06744868035190615,
+    "totalStake": 414097327734265856,
     "top": [
       {
         "votePubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "nodePubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "activatedStake": 16370082620533276,
-        "stakeShare": 0.039527531733294714,
+        "activatedStake": 16457490101986916,
+        "stakeShare": 0.03974304831193695,
         "commission": 0
       },
       {
         "votePubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "nodePubkey": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-        "activatedStake": 16344582413354234,
-        "stakeShare": 0.03946595841861816,
+        "activatedStake": 16351296551645694,
+        "stakeShare": 0.0394866024398463,
         "commission": 7
       },
       {
         "votePubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "nodePubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "activatedStake": 11392761928229404,
-        "stakeShare": 0.027509192780927432,
+        "activatedStake": 11114373682278004,
+        "stakeShare": 0.02684000339507216,
         "commission": 0
       },
       {
         "votePubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "nodePubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "activatedStake": 10265394070516822,
-        "stakeShare": 0.02478702760902197,
+        "activatedStake": 10289150442044852,
+        "stakeShare": 0.024847179039628086,
         "commission": 10
       },
       {
         "votePubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "nodePubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "activatedStake": 9970398786724656,
-        "stakeShare": 0.024074726045764053,
+        "activatedStake": 9972248160570576,
+        "stakeShare": 0.02408189450324093,
         "commission": 0
       },
       {
         "votePubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "nodePubkey": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-        "activatedStake": 8975460340559977,
-        "stakeShare": 0.021672327602513673,
+        "activatedStake": 8979716461600828,
+        "stakeShare": 0.02168503842015441,
         "commission": 7
       },
       {
         "votePubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
         "nodePubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "activatedStake": 8932296890760407,
-        "stakeShare": 0.021568104265880603,
+        "activatedStake": 8868351657494389,
+        "stakeShare": 0.02141610453276187,
         "commission": 5
       },
       {
         "votePubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "nodePubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "activatedStake": 7971463114466049,
-        "stakeShare": 0.0192480556465011,
+        "activatedStake": 8055888652981726,
+        "stakeShare": 0.019454094758494418,
         "commission": 7
       },
       {
         "votePubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "nodePubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "activatedStake": 6910640779047567,
-        "stakeShare": 0.016686572635166375,
+        "activatedStake": 6913854212308902,
+        "stakeShare": 0.01669620581745375,
         "commission": 0
       },
       {
         "votePubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
         "nodePubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "activatedStake": 6470767929561107,
-        "stakeShare": 0.015624446779131787,
+        "activatedStake": 6471853087306375,
+        "stakeShare": 0.015628821182491395,
         "commission": 5
       }
     ]
   },
   "supply": {
-    "totalLamports": 639194500695700517,
-    "circulatingLamports": 594326793343507805,
-    "nonCirculatingLamports": 44867707352192712
+    "totalLamports": 639255206606978891,
+    "circulatingLamports": 594382025061418555,
+    "nonCirculatingLamports": 44873181545560336
   },
   "economics": {
     "sol": {
-      "priceUsd": 57.56,
-      "change24h": -0.1885028248465388
+      "priceUsd": 57.32,
+      "change24h": -0.47244152790806443
     },
     "tvl": {
-      "tvlUsd": 4018314673.0,
-      "date": 1797120000
+      "tvlUsd": 4007137052.0,
+      "date": 1797206400
     },
     "chainOverview": {
-      "tvlUsd": 4045286775.419574,
+      "tvlUsd": 4034338815.4552083,
       "stablecoinsUsd": null,
       "mcapUsd": null
     },
     "dex": {
-      "volume24hUsd": 684138301.38,
-      "volume7dUsd": 7891226248.590001,
-      "change24h": -38.24
+      "volume24hUsd": 670570749.58,
+      "volume7dUsd": 7129888036.72,
+      "change24h": -1.98
     },
     "stablecoins": {
-      "supplyUsd": 13347518491.77,
-      "date": "1797120000"
+      "supplyUsd": 13358574610.72,
+      "date": "1797206400"
     }
   },
   "anomalies": [
@@ -188,62 +188,62 @@
       "severity": "watch",
       "signal": "validator-delinquency",
       "details": {
-        "rate": 0.06598240469208211
+        "rate": 0.06744868035190615
       }
     }
   ],
   "sources": {
-    "health": {
+    "slot": {
       "ok": true,
-      "elapsedMs": 146
+      "elapsedMs": 167
     },
     "blockHeight": {
       "ok": true,
-      "elapsedMs": 145
+      "elapsedMs": 167
     },
-    "slot": {
+    "health": {
       "ok": true,
-      "elapsedMs": 147
+      "elapsedMs": 170
     },
     "epochInfo": {
       "ok": true,
-      "elapsedMs": 148
+      "elapsedMs": 168
     },
     "performance": {
       "ok": true,
-      "elapsedMs": 149
+      "elapsedMs": 181
     },
     "voteAccounts": {
       "ok": true,
-      "elapsedMs": 199
+      "elapsedMs": 226
     },
     "supply": {
       "ok": true,
-      "elapsedMs": 6161
-    },
-    "solPrice": {
-      "ok": true,
-      "elapsedMs": 75
-    },
-    "stablecoins": {
-      "ok": true,
-      "elapsedMs": 117
-    },
-    "chainOverview": {
-      "ok": true,
-      "elapsedMs": 153
+      "elapsedMs": 6336
     },
     "chainTvl": {
       "ok": true,
-      "elapsedMs": 161
+      "elapsedMs": 62
+    },
+    "chainOverview": {
+      "ok": true,
+      "elapsedMs": 63
+    },
+    "solPrice": {
+      "ok": true,
+      "elapsedMs": 96
+    },
+    "stablecoins": {
+      "ok": true,
+      "elapsedMs": 110
     },
     "dexOverview": {
       "ok": true,
-      "elapsedMs": 1146
+      "elapsedMs": 688
     },
     "blockTime": {
       "ok": true,
-      "elapsedMs": 84
+      "elapsedMs": 79
     }
   }
 }
