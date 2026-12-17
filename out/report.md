@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-17T20:32:09Z`  
+Generated: `2026-12-17T23:52:59Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,30 +11,30 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `482740464` / `460742297` |
-| Epoch / progress | `1117` / `45.48%` |
-| Recent throughput | `1.6K` TPS |
-| Recent slot time | `218.18` ms |
-| Active validators | `639` |
-| Delinquent validators | `44` (6.44%) |
-| SOL price | `$57.88` (7.44% 24h) |
-| Solana TVL | `$4,003,544,911.00` |
+| Slot / block height | `482795770` / `460797595` |
+| Epoch / progress | `1117` / `58.28%` |
+| Recent throughput | `1.8K` TPS |
+| Recent slot time | `216.61` ms |
+| Active validators | `638` |
+| Delinquent validators | `45` (6.59%) |
+| SOL price | `$55.92` (3.20% 24h) |
+| Solana TVL | `$3,995,332,463.00` |
 | DEX volume | `$1,135,754,118.76` (24h) |
-| Stablecoin supply | `$13,089,162,046.70` |
+| Stablecoin supply | `$13,091,901,570.87` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 1.6K | 218.18 ms | 99K |
-| 60.0 s | 1.5K | 220.59 ms | 90K |
-| 60.0 s | 1.6K | 220.59 ms | 94K |
-| 60.0 s | 1.7K | 218.18 ms | 101K |
-| 60.0 s | 1.7K | 218.98 ms | 101K |
+| 60.0 s | 1.8K | 216.61 ms | 106K |
+| 60.0 s | 1.8K | 219.78 ms | 108K |
+| 60.0 s | 1.9K | 217.39 ms | 111K |
+| 60.0 s | 2.2K | 217.39 ms | 129K |
+| 60.0 s | 2.3K | 215.83 ms | 136K |
 
 ## Validator concentration
 
-Total active stake: `413083380B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `413083377B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
