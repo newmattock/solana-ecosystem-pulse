@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-17T16:02:46Z",
+  "generatedAt": "2026-12-17T20:32:09Z",
   "network": {
     "name": "Solana",
     "cluster": "mainnet-beta",
@@ -10,69 +10,69 @@
     "rpc": "ok",
     "rpcChecksPassed": 7,
     "rpcChecksTotal": 7,
-    "slot": 482665457,
-    "blockHeight": 460667408,
-    "blockTime": 1797523357
+    "slot": 482740464,
+    "blockHeight": 460742297,
+    "blockTime": 1797539521
   },
   "epoch": {
     "epoch": 1117,
-    "absoluteSlot": 482665457,
-    "slotIndex": 121457,
+    "absoluteSlot": 482740464,
+    "slotIndex": 196464,
     "slotsInEpoch": 432000,
-    "transactionCount": 571630281387,
-    "progress": 0.281150462962963
+    "transactionCount": 571669645027,
+    "progress": 0.4547777777777778
   },
   "performance": {
     "sampleCount": 5,
     "latest": {
-      "numTransactions": 173654.0,
+      "numTransactions": 98577.0,
       "samplePeriodSecs": 60.0,
-      "numSlots": 284.0,
-      "tps": 2894.233333333333,
-      "slotTimeMs": 211.26760563380282
+      "numSlots": 275.0,
+      "tps": 1642.95,
+      "slotTimeMs": 218.1818181818182
     },
     "samples": [
       {
-        "numTransactions": 173654.0,
+        "numTransactions": 98577.0,
         "samplePeriodSecs": 60.0,
-        "numSlots": 284.0,
-        "tps": 2894.233333333333,
-        "slotTimeMs": 211.26760563380282
+        "numSlots": 275.0,
+        "tps": 1642.95,
+        "slotTimeMs": 218.1818181818182
       },
       {
-        "numTransactions": 172270.0,
+        "numTransactions": 90148.0,
         "samplePeriodSecs": 60.0,
-        "numSlots": 278.0,
-        "tps": 2871.1666666666665,
-        "slotTimeMs": 215.8273381294964
+        "numSlots": 272.0,
+        "tps": 1502.4666666666667,
+        "slotTimeMs": 220.58823529411765
       },
       {
-        "numTransactions": 190173.0,
+        "numTransactions": 93928.0,
         "samplePeriodSecs": 60.0,
-        "numSlots": 282.0,
-        "tps": 3169.55,
-        "slotTimeMs": 212.7659574468085
+        "numSlots": 272.0,
+        "tps": 1565.4666666666667,
+        "slotTimeMs": 220.58823529411765
       },
       {
-        "numTransactions": 170767.0,
+        "numTransactions": 100568.0,
         "samplePeriodSecs": 60.0,
-        "numSlots": 282.0,
-        "tps": 2846.116666666667,
-        "slotTimeMs": 212.7659574468085
+        "numSlots": 275.0,
+        "tps": 1676.1333333333334,
+        "slotTimeMs": 218.1818181818182
       },
       {
-        "numTransactions": 199612.0,
+        "numTransactions": 100690.0,
         "samplePeriodSecs": 60.0,
-        "numSlots": 282.0,
-        "tps": 3326.866666666667,
-        "slotTimeMs": 212.7659574468085
+        "numSlots": 274.0,
+        "tps": 1678.1666666666667,
+        "slotTimeMs": 218.97810218978103
       }
     ],
     "anomaly": {
-      "baselineTps": 3020.3583333333336,
-      "baselineSlotTimeMs": 212.7659574468085,
-      "tpsDelta": -0.04175829026909073,
-      "slotTimeDelta": -0.007042253521126714,
+      "baselineTps": 1620.8000000000002,
+      "baselineSlotTimeMs": 219.78316874194934,
+      "tpsDelta": 0.013666090819348385,
+      "slotTimeDelta": -0.0072860472860472834,
       "flags": []
     }
   },
@@ -155,21 +155,21 @@
     ]
   },
   "supply": {
-    "totalLamports": 639435451851224146,
-    "circulatingLamports": 595652526901231028,
-    "nonCirculatingLamports": 43782924949993118
+    "totalLamports": 639435315858682977,
+    "circulatingLamports": 595652389819655457,
+    "nonCirculatingLamports": 43782926039027520
   },
   "economics": {
     "sol": {
-      "priceUsd": 57.11,
-      "change24h": 6.575687382878873
+      "priceUsd": 57.88,
+      "change24h": 7.444468306149779
     },
     "tvl": {
-      "tvlUsd": 3981366737.0,
+      "tvlUsd": 4003544911.0,
       "date": 1797465600
     },
     "chainOverview": {
-      "tvlUsd": 4008567175.265058,
+      "tvlUsd": 4030742309.546433,
       "stablecoinsUsd": null,
       "mcapUsd": null
     },
@@ -179,7 +179,7 @@
       "change24h": 6.26
     },
     "stablecoins": {
-      "supplyUsd": 13087619280.39,
+      "supplyUsd": 13089162046.699999,
       "date": "1797465600"
     }
   },
@@ -193,57 +193,57 @@
     }
   ],
   "sources": {
-    "health": {
+    "epochInfo": {
       "ok": true,
-      "elapsedMs": 213
-    },
-    "blockHeight": {
-      "ok": true,
-      "elapsedMs": 212
+      "elapsedMs": 159
     },
     "slot": {
       "ok": true,
-      "elapsedMs": 214
+      "elapsedMs": 162
     },
     "performance": {
       "ok": true,
-      "elapsedMs": 216
+      "elapsedMs": 188
     },
-    "epochInfo": {
+    "health": {
       "ok": true,
-      "elapsedMs": 218
+      "elapsedMs": 192
+    },
+    "blockHeight": {
+      "ok": true,
+      "elapsedMs": 198
     },
     "voteAccounts": {
       "ok": true,
-      "elapsedMs": 374
+      "elapsedMs": 367
     },
     "supply": {
       "ok": true,
-      "elapsedMs": 6900
+      "elapsedMs": 6413
     },
     "chainOverview": {
       "ok": true,
-      "elapsedMs": 46
-    },
-    "chainTvl": {
-      "ok": true,
-      "elapsedMs": 56
+      "elapsedMs": 100
     },
     "stablecoins": {
       "ok": true,
-      "elapsedMs": 87
+      "elapsedMs": 127
     },
     "solPrice": {
       "ok": true,
-      "elapsedMs": 90
+      "elapsedMs": 130
+    },
+    "chainTvl": {
+      "ok": true,
+      "elapsedMs": 130
     },
     "dexOverview": {
       "ok": true,
-      "elapsedMs": 1561
+      "elapsedMs": 1316
     },
     "blockTime": {
       "ok": true,
-      "elapsedMs": 173
+      "elapsedMs": 137
     }
   }
 }
