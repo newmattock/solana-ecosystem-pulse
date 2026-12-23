@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-22T20:50:00Z`  
+Generated: `2026-12-23T01:19:45Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,30 +11,30 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `484738599` / `462739913` |
-| Epoch / progress | `1122` / `8.01%` |
-| Recent throughput | `2.1K` TPS |
-| Recent slot time | `215.83` ms |
-| Active validators | `639` |
-| Delinquent validators | `51` (7.39%) |
-| SOL price | `$59.26` (4.11% 24h) |
-| Solana TVL | `$3,928,581,341.00` |
-| DEX volume | `$956,141,674.96` (24h) |
-| Stablecoin supply | `$12,835,706,527.64` |
+| Slot / block height | `484813235` / `462814544` |
+| Epoch / progress | `1122` / `25.29%` |
+| Recent throughput | `1.5K` TPS |
+| Recent slot time | `216.61` ms |
+| Active validators | `641` |
+| Delinquent validators | `49` (7.10%) |
+| SOL price | `$59.14` (2.76% 24h) |
+| Solana TVL | `$4,093,457,387.00` |
+| DEX volume | `$1,205,581,740.55` (24h) |
+| Stablecoin supply | `$12,877,703,329.76` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 2.1K | 215.83 ms | 124K |
-| 60.0 s | 1.9K | 215.83 ms | 116K |
-| 60.0 s | 2.1K | 214.29 ms | 125K |
-| 60.0 s | 2.4K | 215.05 ms | 145K |
-| 60.0 s | 2.5K | 217.39 ms | 150K |
+| 60.0 s | 1.5K | 216.61 ms | 90K |
+| 60.0 s | 1.7K | 216.61 ms | 103K |
+| 60.0 s | 1.7K | 220.59 ms | 101K |
+| 60.0 s | 1.8K | 222.22 ms | 107K |
+| 60.0 s | 1.6K | 217.39 ms | 96K |
 
 ## Validator concentration
 
-Total active stake: `415998936B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `416168213B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
@@ -43,7 +43,7 @@ Total active stake: `415998936B` lamports. The table is ranked by activated stak
 | 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 2.66% | 0% |
 | 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 2.51% | 10% |
 | 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 2.37% | 0% |
-| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 2.23% | 7% |
+| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 2.22% | 7% |
 | 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 2.14% | 5% |
 | 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 1.95% | 7% |
 | 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 1.67% | 0% |
