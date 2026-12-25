@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-25T07:41:08Z`  
+Generated: `2026-12-25T15:10:59Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,38 +11,38 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `485717439` / `463717856` |
-| Epoch / progress | `1124` / `34.59%` |
-| Recent throughput | `1.1K` TPS |
-| Recent slot time | `217.39` ms |
-| Active validators | `640` |
-| Delinquent validators | `50` (7.25%) |
-| SOL price | `$61.54` (3.19% 24h) |
-| Solana TVL | `$4,109,928,048.00` |
-| DEX volume | `$1,385,873,471.10` (24h) |
-| Stablecoin supply | `$12,905,851,387.19` |
+| Slot / block height | `485842278` / `463842551` |
+| Epoch / progress | `1124` / `63.49%` |
+| Recent throughput | `2.0K` TPS |
+| Recent slot time | `223.05` ms |
+| Active validators | `641` |
+| Delinquent validators | `49` (7.10%) |
+| SOL price | `$60.96` (-1.17% 24h) |
+| Solana TVL | `$4,116,863,113.00` |
+| DEX volume | `$1,415,097,489.10` (24h) |
+| Stablecoin supply | `$12,905,631,343.45` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 1.1K | 217.39 ms | 68K |
-| 60.0 s | 1.1K | 220.59 ms | 65K |
-| 60.0 s | 1.2K | 220.59 ms | 71K |
-| 60.0 s | 1.2K | 212.01 ms | 70K |
-| 60.0 s | 1.3K | 218.98 ms | 77K |
+| 60.0 s | 2.0K | 223.05 ms | 121K |
+| 60.0 s | 1.5K | 209.79 ms | 90K |
+| 60.0 s | 1.5K | 219.78 ms | 88K |
+| 60.0 s | 1.6K | 215.05 ms | 98K |
+| 60.0 s | 1.6K | 218.98 ms | 98K |
 
 ## Validator concentration
 
-Total active stake: `415936976B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `416292501B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
-| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 4.14% | 7% |
-| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 3.92% | 0% |
+| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 4.13% | 7% |
+| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 3.91% | 0% |
 | 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 2.67% | 0% |
-| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 2.52% | 10% |
-| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 2.38% | 0% |
+| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 2.51% | 10% |
+| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 2.37% | 0% |
 | 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 2.22% | 7% |
 | 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 2.15% | 5% |
 | 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 1.96% | 7% |
@@ -51,6 +51,7 @@ Total active stake: `415936976B` lamports. The table is ranked by activated stak
 
 ## Signals
 
+- **watch** `tps-shift`
 - **watch** `validator-delinquency`
 
 ## Sources and limitations
