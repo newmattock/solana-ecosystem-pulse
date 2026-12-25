@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-25T15:10:59Z`  
+Generated: `2026-12-25T20:31:11Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,30 +11,30 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `485842278` / `463842551` |
-| Epoch / progress | `1124` / `63.49%` |
-| Recent throughput | `2.0K` TPS |
-| Recent slot time | `223.05` ms |
-| Active validators | `641` |
-| Delinquent validators | `49` (7.10%) |
-| SOL price | `$60.96` (-1.17% 24h) |
-| Solana TVL | `$4,116,863,113.00` |
+| Slot / block height | `485931147` / `463931328` |
+| Epoch / progress | `1124` / `84.06%` |
+| Recent throughput | `1.4K` TPS |
+| Recent slot time | `216.61` ms |
+| Active validators | `637` |
+| Delinquent validators | `53` (7.68%) |
+| SOL price | `$60.91` (1.65% 24h) |
+| Solana TVL | `$4,085,170,026.00` |
 | DEX volume | `$1,415,097,489.10` (24h) |
-| Stablecoin supply | `$12,905,631,343.45` |
+| Stablecoin supply | `$12,905,797,389.49` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 2.0K | 223.05 ms | 121K |
-| 60.0 s | 1.5K | 209.79 ms | 90K |
-| 60.0 s | 1.5K | 219.78 ms | 88K |
-| 60.0 s | 1.6K | 215.05 ms | 98K |
-| 60.0 s | 1.6K | 218.98 ms | 98K |
+| 60.0 s | 1.4K | 216.61 ms | 86K |
+| 60.0 s | 1.5K | 220.59 ms | 93K |
+| 60.0 s | 1.5K | 218.18 ms | 91K |
+| 60.0 s | 1.6K | 211.27 ms | 95K |
+| 60.0 s | 1.7K | 215.83 ms | 105K |
 
 ## Validator concentration
 
-Total active stake: `416292501B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `416292444B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
@@ -51,7 +51,6 @@ Total active stake: `416292501B` lamports. The table is ranked by activated stak
 
 ## Signals
 
-- **watch** `tps-shift`
 - **watch** `validator-delinquency`
 
 ## Sources and limitations
