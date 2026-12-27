@@ -1,6 +1,6 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-26T22:25:11Z`  
+Generated: `2026-12-27T01:54:06Z`  
 Cluster: `mainnet-beta`  
 Read-only status: **OK**
 
@@ -11,35 +11,35 @@ Read-only status: **OK**
 | Metric | Value |
 | --- | ---: |
 | RPC health | `ok` |
-| Slot / block height | `486362577` / `464362319` |
-| Epoch / progress | `1125` / `83.93%` |
-| Recent throughput | `2.3K` TPS |
-| Recent slot time | `218.98` ms |
-| Active validators | `637` |
-| Delinquent validators | `54` (7.81%) |
-| SOL price | `$59.88` (-2.96% 24h) |
-| Solana TVL | `$4,069,901,021.00` |
-| DEX volume | `$1,245,638,499.48` (24h) |
-| Stablecoin supply | `$12,759,650,772.42` |
+| Slot / block height | `486420664` / `464420326` |
+| Epoch / progress | `1125` / `97.38%` |
+| Recent throughput | `1.9K` TPS |
+| Recent slot time | `215.83` ms |
+| Active validators | `636` |
+| Delinquent validators | `55` (7.96%) |
+| SOL price | `$59.83` (-2.56% 24h) |
+| Solana TVL | `$4,056,617,362.00` |
+| DEX volume | `$1,038,249,716.72` (24h) |
+| Stablecoin supply | `$12,844,149,592.97` |
 
 ## Network performance
 
 | Sample | TPS | Slot time | Transactions |
 | ---: | ---: | ---: | ---: |
-| 60.0 s | 2.3K | 218.98 ms | 137K |
-| 60.0 s | 2.4K | 215.83 ms | 146K |
-| 60.0 s | 2.3K | 222.22 ms | 141K |
-| 60.0 s | 2.2K | 212.77 ms | 130K |
-| 60.0 s | 2.1K | 218.18 ms | 125K |
+| 60.0 s | 1.9K | 215.83 ms | 117K |
+| 60.0 s | 2.0K | 214.29 ms | 119K |
+| 60.0 s | 2.2K | 212.01 ms | 132K |
+| 60.0 s | 2.2K | 219.78 ms | 135K |
+| 60.0 s | 2.4K | 218.18 ms | 146K |
 
 ## Validator concentration
 
-Total active stake: `416514841B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
+Total active stake: `416150797B` lamports. The table is ranked by activated stake; vote and node keys are identifiers, not labels for operators.
 
 | Rank | Vote account | Stake share | Commission |
 | ---: | --- | ---: | ---: |
 | 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 4.13% | 7% |
-| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 3.91% | 0% |
+| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 3.92% | 0% |
 | 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 2.68% | 0% |
 | 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 2.51% | 10% |
 | 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 2.37% | 0% |
